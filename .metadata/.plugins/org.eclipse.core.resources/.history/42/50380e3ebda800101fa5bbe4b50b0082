@@ -1,0 +1,5 @@
+package com.vantu.quizapp.service;
+
+public class QuizService {
+
+}

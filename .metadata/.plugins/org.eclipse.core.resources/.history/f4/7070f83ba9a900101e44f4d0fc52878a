@@ -1,0 +1,7 @@
+package com.vantu.quiz_service.model;
+
+public class QuizDTO {
+	String category;
+	Integer numQ;
+	String title;
+}

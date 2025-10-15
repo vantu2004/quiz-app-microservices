@@ -1,0 +1,12 @@
+1760491373118	Rename package 'com.vantu.quizapp.controller'
+1760491383613	Rename package 'com.vantu.quizapp.model'
+1760491392668	Rename package 'com.vantu.quizapp.repository'
+1760491403845	Rename package 'com.vantu.quizapp.service'
+1760491458894	Delete elements
+1760492165724	Rename package 'com.vantu.question.controller'
+1760492178523	Rename package 'com.vantu.question.model'
+1760492187486	Rename package 'com.vantu.question.repository'
+1760492197366	Rename package 'com.vantu.question.service'
+1760525119745	Copy package
+1760525256315	Delete element
+1760546422137	Copy compilation unit

@@ -1,0 +1,14 @@
+package com.vantu.quizapp.service;
+
+import org.springframework.stereotype.Service;
+
+import com.vantu.quizapp.repository.QuizRepository;
+
+import lombok.RequiredArgsConstructor;
+
+@Service
+@RequiredArgsConstructor
+public class QuizService {
+	private final QuizRepository quizRepository;
+	
+}
